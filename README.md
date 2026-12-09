@@ -4,7 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-haniff--kamal-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/haniff-kamal)
 [![Email](https://img.shields.io/badge/Email-haniffkamal.abd%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:haniffkamal.abd@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-View_online-2EA44F?style=for-the-badge&logo=githubpages&logoColor=white)](https://haniffkamal.github.io/ai-engineer-sunway-resume/)
+[![Resume](https://img.shields.io/badge/Resume-View_online-2EA44F?style=for-the-badge&logo=githubpages&logoColor=white)](https://haniffkamal.github.io/haniff-kamal-resume/)
 ![Profile views](https://komarev.com/ghpvc/?username=HaniffKamal&style=for-the-badge&color=2F81F7&label=Profile+views)
 
 </div>
