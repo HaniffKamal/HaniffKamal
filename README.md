@@ -5,7 +5,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-haniff--kamal-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/haniff-kamal)
 [![Email](https://img.shields.io/badge/Email-haniffkamal.abd%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:haniffkamal.abd@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-View_online-2EA44F?style=for-the-badge&logo=githubpages&logoColor=white)](https://haniffkamal.github.io/haniff-kamal-resume/)
-![Profile views](https://komarev.com/ghpvc/?username=HaniffKamal&style=for-the-badge&color=2F81F7&label=Profile+views)
 
 </div>
 
@@ -37,6 +36,7 @@ class AbdullahHaniff:
 - 🔗 Orchestrated **four ML models** across three services in one **FastAPI** pipeline (~4 s per ~6.6 s clip).
 - 🐳 Packaged GPU models into multi-stage **CUDA Docker** images and a five-service **Docker Compose** stack.
 - ☁️ Deployed a **RAG chatbot on AWS** with **Terraform**, **Ansible** and keyless **GitHub Actions** CI/CD.
+- 🏗️ Built a **DevOps bootcamp capstone** on AWS: **Terraform** VPC, **Ansible over SSM** (port 22 never used), and **ECR** releases from **GitHub Actions** behind a Terraform plan gate.
 
 <sub>Speech and LLM metrics are lab benchmarks from a TRL 4 research prototype.</sub>
 
@@ -108,6 +108,7 @@ RAG with header-aware chunking and an 8-rule anti-hallucination prompt, Terrafor
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
 | 🤖 [**ai-chatbot-devops**](https://github.com/HaniffKamal/ai-chatbot-devops) | RAG chatbot microservice with 3-tier LLM failover, Terraform-built AWS infrastructure, keyless CI/CD and Grafana monitoring. Live demo on request. | `FastAPI` `ChromaDB` `Docker` `AWS` `Terraform` |
+| 🏗️ [**devops-bootcamp-project**](https://github.com/HaniffKamal/devops-bootcamp-project) | DevOps bootcamp capstone: Terraform-built AWS VPC, Ansible over SSM, keyless GitHub Actions CI/CD to private ECR, and Prometheus/Grafana monitoring. [Docs](https://docs.haniffkamal.my) | `Terraform` `Ansible` `AWS` `Docker` `GitHub Actions` |
 | 🧠 [**NLP_Analysis**](https://github.com/HaniffKamal/NLP_Analysis) | NLP behavioural-analysis pipeline for ASR transcripts: sentiment, emotion and intent classifiers feeding a deterministic rules engine. | `Python` `Transformers` |
 | 📄 [**resume-as-code**](https://github.com/HaniffKamal/resume-as-code) | Version-controlled resumes: JSON validated in CI, then published as HTML and PDF on GitHub Pages (customised fork). | `GitHub Actions` `JSON Resume` |
 | ⚙️ [**Virtual_Pneumatic_System**](https://github.com/HaniffKamal/Virtual_Pneumatic_System) | Final-year project: web-based pneumatic control simulator with PID control and live parameter tuning. | `Python` `Flask` `JavaScript` |
@@ -122,7 +123,7 @@ RAG with header-aware chunking and an 8-rule anti-hallucination prompt, Terrafor
 - Diploma in Electronic Engineering, 2019 – 2022
 
 **Certifications**
-- Infratify DevOps Bootcamp 2026 (Cohort 2): certificate of completion
+- Infratify DevOps Bootcamp 2026 (Cohort 2): certificate of completion · [final project](https://github.com/HaniffKamal/devops-bootcamp-project)
 - CompTIA SecurityX (CASP+)
 - Cisco Ethical Hacker
 - ISC2 Certified in Cybersecurity (CC): training certificate of completion
