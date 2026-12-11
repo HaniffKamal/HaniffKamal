@@ -16,7 +16,7 @@
 class AbdullahHaniff:
     role     = "Research Officer · AI/ML Engineering"
     company  = "MIMOS Berhad"
-    location = "Selangor, Malaysia 🇲🇾"
+    location = "Kuala Lumpur, Malaysia 🇲🇾"
     focus    = [
         "Model training & fine-tuning",
         "Inference & multi-model integration",
